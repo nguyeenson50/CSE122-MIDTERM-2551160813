@@ -1,0 +1,340 @@
+
+/* CAU HINH CHUNG */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263238;
+    background: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #0860d8;
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #0860d8;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(120deg, #061b50, #075bd0);
+    color: white;
+    padding: 100px 0;
+}
+
+.banner h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: #e0eaff;
+}
+
+.banner-btn {
+    display: inline-block;
+    background: #0860d8;
+    color: white;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.banner-btn:hover {
+    background: #0045a8;
+}
+
+/* PRODUCTS */
+.products {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.product-card p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #0860d8;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    width: 100%;
+    background: #0860d8;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.product-card button:hover {
+    background: #0045a8;
+}
+
+/* CART AND ORDER */
+.checkout {
+    background: #edf4ff;
+    padding: 30px 0;
+}
+
+.checkout-content {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 20px;
+}
+
+.cart-box,
+.order-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.cart-box h2,
+.order-box h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    background: #f0f3f5;
+    padding: 12px 8px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.cart-footer h3 {
+    font-size: 19px;
+}
+
+#totalPrice {
+    color: #0860d8;
+}
+
+.clear-btn {
+    padding: 7px 10px;
+    background: white;
+    border: 1px solid #999;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ORDER FORM */
+.order-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-box label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.order-box input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.order-btn {
+    background: #0860d8;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background: #0045a8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-content {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+}
+
+/* SAN PHAM TRONG GIO HANG */
+.cart-product {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-product img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* NUT TANG GIAM */
+.quantity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 4px;
+}
+
+.quantity button {
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 2px 5px;
+}
+
+.quantity button:hover {
+    color: #0860d8;
+}
+
+/* NUT XOA SAN PHAM */
+table td button {
+    cursor: pointer;
+}
+
+table td button:hover {
+    color: red;
+}
+
+/* GIO HANG */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.cart-box {
+    min-width: 0;
+}
+
+/* DIEN THOAI */
+@media (max-width: 500px) {
+    .cart-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-product {
+        flex-direction: column;
+    }
+}
